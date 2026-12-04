@@ -16,13 +16,11 @@ pipeline {
         }
 
         stage('Check Docker Access') {
-            steps {
-                bat 'whoami'
-                bat 'where docker'
-                bat '"C:\\Users\\STUDENT\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" --version'
-                bat '"C:\\Users\\STUDENT\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" info'
-            }
-        }
+    steps {
+        bat '"C:\\Users\\STUDENT\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" --version'
+        bat '"C:\\Users\\STUDENT\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" info'
+    }
+}
 
         stage('2. Application Build & Test') {
             steps {
